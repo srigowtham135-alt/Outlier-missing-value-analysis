@@ -1,0 +1,11 @@
+OrderID,CustomerID,Product,Sales,Region
+101,C001,Mobile,15000,South
+102,C002,Laptop,55000,North
+103,C003,Shoes,3000,East
+104,C004,Headphones,,South
+105,C005,TShirt,1500,West
+106,C006,TV,40000,North
+107,C007,Watch,500000,East
+108,C008,Tablet,18000,
+109,C009,Shoes,3500,West
+110,C010,Laptop,60000,South
